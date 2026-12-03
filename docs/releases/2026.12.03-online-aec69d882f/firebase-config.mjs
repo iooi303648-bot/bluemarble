@@ -1,0 +1,2 @@
+// Public web-app configuration, shared with the teacher's other classroom games.
+export const firebaseConfig={apiKey:'AIzaSyAfnuhRiGDJxnFiBotfiYjaifd6LuRGnEA',authDomain:'davinchcode-d6858.firebaseapp.com',databaseURL:'https://davinchcode-d6858-default-rtdb.asia-southeast1.firebasedatabase.app',projectId:'davinchcode-d6858',storageBucket:'davinchcode-d6858.firebasestorage.app',messagingSenderId:'576009441906',appId:'1:576009441906:web:bfb33c1df595b0354528eb'};

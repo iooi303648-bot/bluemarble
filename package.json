@@ -1,13 +1,17 @@
 {
-  "name": "world-blue-marble-grade6",
-  "version": "1.0.0",
+  "name": "blue-marble-classroom",
+  "version": "2.0.0",
   "private": true,
-  "description": "Grade 6 social studies Blue Marble style multiplayer web game.",
-  "main": "server_with_theme.js",
   "scripts": {
+    "test": "node --test tests/engine.test.mjs tests/room.test.mjs",
+    "simulate": "node tests/simulate.mjs 5000",
+    "build": "node scripts/build.mjs",
+    "dev": "node server.mjs",
     "start": "node server_with_theme.js"
   },
   "engines": {
-    "node": ">=18"
-  }
+    "node": ">=22"
+  },
+  "description": "2–4 player classroom Blue Marble with Firebase Realtime Database and GitHub Pages",
+  "main": "server_with_theme.js"
 }
